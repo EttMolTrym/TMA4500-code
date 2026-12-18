@@ -12,12 +12,10 @@ from matplotlib.ticker import NullLocator
 import numpy as np
 from scipy import fft
 
-if (Path(__file__).resolve().parent / "solver.py").is_file():
-    from solver import solver_linear
-    from solver_nonlinear import solver_nonlinear
-else:
-    from det_base.solver import solver_linear
-    from det_base.solver_nonlinear import solver_nonlinear
+
+from solver import solver_linear
+from solver_nonlinear import solver_nonlinear
+
 
 
 def domain(length):

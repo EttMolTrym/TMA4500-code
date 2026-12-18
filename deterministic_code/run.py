@@ -8,7 +8,7 @@ L = 10
 N = 100
 T = 1.8
 k = 0.01 * (L/N)
-L_operation = "5"
+L_operation = "3"
 
 
 x = np.arange(N) * L/N

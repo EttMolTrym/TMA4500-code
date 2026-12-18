@@ -2,18 +2,14 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-try:
-    from EM import Ornstein_Uhlenbeck
-except ModuleNotFoundError as exc:
-    if exc.name != "EM":
-        raise
-    from OU import Ornstein_Uhlenbeck
+from EM import Ornstein_Uhlenbeck
+
 
 T = 5
 lamb = 2
 sigmas = (0.1, 0.5, 1.0)
 eta0 = "random"
-N = 1024
+N = 5000
 seed = 1
 n_paths = 10
 

@@ -13,7 +13,7 @@ big_print = False
 L = 2 #length
 N = 1024 #grid
 T = 2.0 # end of time
-dt = 0.001 #* (L/N)
+dt = 0.0001 #* (L/N)
 L_operation = "4.5"
 N_operation = "1"
 alpha_val = -0.0
@@ -66,6 +66,12 @@ for threshold in (0.0, 0.1, 0.2, 0.3):
 # Find the lowest sampled rate across all runs and when it occurred.
 n, j = np.unravel_index(rates.argmin(), rates.shape)
 print(f"Lowest rate: {rates[n, j]:.4f} at t={n * dt:.3f} in run {j + 1}")
+
+# substeps = 10
+# clock_rates = np.repeat(clock_rates, substeps, axis=0)
+# dt = dt / substeps
+# Nt = len(clock_rates)
+# times = np.arange(Nt + 1) * dt
 
 # Solutions have shape (realization, time, space).
 U_stochastic = np.empty((N_runs, Nt + 1, N))
